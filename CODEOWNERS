@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @ESHIWU
+/src/backend/database.py      @ESHIWU
+/src/backend/routers/auth.py  @ESHIWU
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @ESHIWU
